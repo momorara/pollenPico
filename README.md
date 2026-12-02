@@ -26,3 +26,27 @@ PM10　 10μm　　 　粉じん、花粉など<br>
 Blynkの設定については、Blynk設定_表示編v02.pdfを参照ください。<br>
 Blynkのライセンス上、使用者で設定していただく必要か゜あります。<br>
 
+<h4><<動作環境>></h4>
+ファームウェア(RPI_PICO_W-20260824-v1.29.0.uf2)　で動作確認済み<br>
+
+<h4><<ファームウェア置き場>></h4>
+https://micropython.org/download/RPI_PICO_W/<br>
+
+<h4><<使用説明資料>></h4>
+説明書類の中の資料を確認ください。
+お問い合わせに関しては、購入ページからお願いします。　<br>
+
+<h4><<メンテナンス情報>></h4>
+
+<h4><<サポート窓口>></h4>
+  メールアドレスが　tkj-works@mbr.nifty.com に変更になっています。<br>
+  資料等を修正中ですが、ご注意ください。<br>
+  サポートコミュニティー　https://www.facebook.com/groups/3773038759434230<br>
+<br>
+-------------------------------------------<br>
+Raspberry Pi sensor expansion board<br>
+Python example included<br>
+Purchase here:<br>
+ECサイトで購入可能<br>
+https://raspi.thebase.in/<br>
+
