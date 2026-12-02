@@ -14,7 +14,6 @@ v1.0
 """
 def BLYNK_token():
     BLYNK_AUTH = 'Your_Token'  # Blynkの認証トークン
-    BLYNK_AUTH = 'WMDLGpYkPCMsrJZEmtd9vi277I8dcXmI' 
     return BLYNK_AUTH
 
 def ID_PASS():
@@ -22,13 +21,6 @@ def ID_PASS():
     # あなたのwifiの設定に変更してください。
     ssid        = 'your ssid'
     password    = 'your password'
-
-    #  ソーズ
-    ssid        = 'TKJ'
-    password    = '19601121'
-    # izumo
-    # ssid        = 'snow4'
-    # password    = '0728244490'
     return ssid,password
 
 def Threshold():
