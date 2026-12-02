@@ -1,0 +1,44 @@
+
+TKJ製作所
+Third Party Software Notices
+
+本製品および付属ソフトウェアでは、
+以下のオープンソースソフトウェアを使用しています。
+
+--------------------------------------------------
+1. MicroPython
+--------------------------------------------------
+License: MIT License
+Copyright (c) 2013-2017 Damien P. George, and others
+
+Source:
+https://github.com/micropython/micropython
+
+--------------------------------------------------
+2. urequests
+--------------------------------------------------
+Project: MicroPython urequests
+Source:
+https://github.com/micropython/micropython-lib
+
+License:
+使用しているバージョンのモジュールに付属する
+metadata.txt等で確認したライセンスを適用します。
+
+--------------------------------------------------
+3. Blynk
+--------------------------------------------------
+Service:
+https://blynk.io/
+
+Web表示にはBlynk Cloudおよびアプリを使用しています。
+Blynkサービスの利用については、
+Blynkの利用規約に従います。
+
+--------------------------------------------------
+
+TKJ製作所が作成したプログラムは
+MIT Licenseで公開しています。
+
+外部ライブラリについては、それぞれの
+著作権表示およびライセンス条件が適用されます。
